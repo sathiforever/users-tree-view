@@ -1,0 +1,13 @@
+.layout {
+  display: flex;
+
+  .sidebar {
+    width: 240px;
+    background-color: $secondary-color;
+  }
+
+  .content {
+    flex-grow: 1;
+    padding: 24px;
+  }
+}

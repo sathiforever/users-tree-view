@@ -1,0 +1,9 @@
+.tree-node {
+  cursor: pointer;
+  padding: 4px 8px;
+
+  &.selected {
+    background-color: $secondary-color;
+    border-radius: 4px;
+  }
+}

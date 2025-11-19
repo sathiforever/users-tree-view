@@ -1,0 +1,8 @@
+.loader {
+  @include flex-center;
+  height: 100vh;
+}
+
+.error-message {
+  margin: 16px 0;
+}
